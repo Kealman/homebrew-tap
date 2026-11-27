@@ -1,9 +1,9 @@
 class Cland < Formula
   desc "Coordinate a crew of coding agents"
   homepage "https://cland.app"
-  url "https://codeload.github.com/Kealman/cland-v0/tar.gz/refs/tags/v0.4.0"
-  version "0.4.0"
-  sha256 "02c862542884527ebdd8026d02417a6b897c1eb16db0b3d4883cad0078944d3f"
+  url "https://codeload.github.com/Kealman/cland-v0/tar.gz/refs/tags/v0.4.1"
+  version "0.4.1"
+  sha256 "f713717448f2a5c0f666a6cd8cd480f46e7c503a19671feea2491d8044a2cdb1"
   license "Apache-2.0"
 
   depends_on "node@24"
